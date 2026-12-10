@@ -1,0 +1,2 @@
+# quake-cpu-renderer
+A software rasterizer that loads Quake's E1M1 straight from Quake's original files, written from scratch in C++. You can fly around the familiar version of the level, textured and lit with Quake's original baked lighting. 
